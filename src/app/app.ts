@@ -1,9 +1,9 @@
 import { Component, signal } from '@angular/core';
-import { Home } from './home/home';
 import { Header } from './components/header/header';
+import { RouterOutlet } from '@angular/router';
 
 @Component({
-  imports: [Home, Header],
+  imports: [Header, RouterOutlet],
   selector: 'app-root',
   styles: [
     `
@@ -13,13 +13,13 @@ import { Header } from './components/header/header';
       main {
         padding: 16px;
       }
-    `
+    `,
   ],
   template: `
-   <app-header></app-header>
-   <main>
-     <app-home></app-home>
-   </main>
+    <app-header></app-header>
+    <main>
+      <router-outlet></router-outlet>
+    </main>
   `,
 })
 export class App {
