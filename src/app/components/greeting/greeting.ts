@@ -1,0 +1,12 @@
+import { Component, input } from '@angular/core';
+
+@Component({
+  imports: [],
+  selector: 'app-greeting',
+  styleUrl: './greeting.css',
+  templateUrl: './greeting.html',
+})
+export class Greeting {
+  message  = input('Hello Hello')
+}
+
